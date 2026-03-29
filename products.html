@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All — CRUDE.</title>
+  <meta name="description" content="Browse all CRUDE. premium kitchen tools. Knives, cookware, cutting boards, mixing bowls and spice storage.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── NAVBAR ─────────────────────────────────────────── -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">CRUDE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-btn" aria-label="Cart">
+        🛒
+        <span class="cart-count">0</span>
+      </a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ── MOBILE MENU ────────────────────────────────────── -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="menu-close">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="products.html" onclick="toggleMenu()">Shop</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="cart.html" onclick="toggleMenu()">Cart</a>
+</div>
+
+<!-- ── PAGE HERO ──────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container">
+    <h1>Shop All Kitchen Gear</h1>
+    <p>Professional-grade tools for the serious home cook. Every product is chef-tested and built to last.</p>
+  </div>
+</div>
+
+<!-- ── MARQUEE ────────────────────────────────────────── -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Chef Knives</span><span class="dot">•</span>
+    <span>Cast Iron Cookware</span><span class="dot">•</span>
+    <span>Bamboo Cutting Boards</span><span class="dot">•</span>
+    <span>Ceramic Mixing Bowls</span><span class="dot">•</span>
+    <span>Spice Storage</span><span class="dot">•</span>
+    <span>Cook Bold</span><span class="dot">•</span>
+    <span>Live Raw</span><span class="dot">•</span>
+    <span>Chef Knives</span><span class="dot">•</span>
+    <span>Cast Iron Cookware</span><span class="dot">•</span>
+    <span>Bamboo Cutting Boards</span><span class="dot">•</span>
+    <span>Ceramic Mixing Bowls</span><span class="dot">•</span>
+    <span>Spice Storage</span><span class="dot">•</span>
+    <span>Cook Bold</span><span class="dot">•</span>
+    <span>Live Raw</span><span class="dot">•</span>
+  </div>
+</div>
+
+<!-- ── PRODUCTS SECTION ───────────────────────────────── -->
+<section class="products-section">
+  <div class="container">
+
+    <div class="section-header">
+      <div>
+        <div class="section-label">Collection</div>
+        <h2 class="section-title">All Products</h2>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="Knives">Knives</button>
+        <button class="filter-tab" data-filter="Cookware">Cookware</button>
+        <button class="filter-tab" data-filter="Boards">Boards</button>
+        <button class="filter-tab" data-filter="Bowls">Bowls</button>
+        <button class="filter-tab" data-filter="Storage">Storage</button>
+      </div>
+    </div>
+
+    <div class="products-grid" id="products-grid">
+      <!-- Rendered by script.js renderProducts() -->
+    </div>
+
+  </div>
+</section>
+
+<!-- ── PROMO BANNER ─────────────────────────────────────── -->
+<div class="promo-banner">
+  <p>USE CODE <strong>CRUDE10</strong> FOR 10% OFF — FREE SHIPPING OVER <strong>$75</strong></p>
+</div>
+
+<!-- ── FEATURES STRIP ───────────────────────────────────── -->
+<div class="features-strip">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">🚚</div>
+        <div class="feature-title">Free Shipping</div>
+        <div class="feature-desc">On orders over $75</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔪</div>
+        <div class="feature-title">Premium Quality</div>
+        <div class="feature-desc">Chef-tested, chef-approved</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">↩</div>
+        <div class="feature-title">30-Day Returns</div>
+        <div class="feature-desc">No questions asked</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">Secure Checkout</div>
+        <div class="feature-desc">256-bit SSL encryption</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── FOOTER ───────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">CRUDE<span style="color:var(--red)">.</span></a>
+        <p>Premium kitchen tools for serious cooks. No compromises, no shortcuts. Cook bold. Live raw.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="#" class="social-btn" aria-label="TikTok">🎵</a>
+          <a href="#" class="social-btn" aria-label="Pinterest">📌</a>
+          <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="products.html">Knives</a></li>
+          <li><a href="products.html">Cookware</a></li>
+          <li><a href="products.html">Boards</a></li>
+          <li><a href="products.html">Bowls</a></li>
+          <li><a href="products.html">Storage</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+          <li><a href="cookie-policy.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CRUDE. All rights reserved. | <a href="mailto:hello@crude.site">hello@crude.site</a></p>
+      <p>42 Iron Forge Blvd, Austin TX 78701</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ── COOKIE BANNER ────────────────────────────────────── -->
+<div id="cookie-banner" class="cookie-banner">
+  <p>We use cookies to enhance your experience. By continuing to browse you agree to our <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn-red" id="cookie-accept">Accept</button>
+    <button class="btn-outline" id="cookie-decline">Decline</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

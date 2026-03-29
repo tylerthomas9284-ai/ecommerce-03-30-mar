@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ceramic Spice Jar Collection — CRUDE.</title>
+  <meta name="description" content="12 hand-crafted ceramic spice jars with airtight bamboo lids. Includes chalkboard labels and chalk pen. CRUDE. kitchen storage.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">CRUDE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-btn">🛒<span class="cart-count">0</span></a>
+      <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="menu-close">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="products.html" onclick="toggleMenu()">Shop</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="cart.html" onclick="toggleMenu()">Cart</a>
+</div>
+
+<div class="container">
+  <nav class="breadcrumb">
+    <a href="index.html">Home</a><span>›</span>
+    <a href="products.html">Shop</a><span>›</span>
+    <a href="products.html">Storage</a><span>›</span>
+    <span>Ceramic Spice Jar Collection</span>
+  </nav>
+</div>
+
+<section class="product-detail-section">
+  <div class="container">
+    <div class="product-detail-grid">
+
+      <div class="product-gallery">
+        <div class="main-image-wrap">
+          <img id="main-product-img"
+            src="https://images.unsplash.com/photo-1768726455388-40aaf49698d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600"
+            alt="Ceramic Spice Jar Collection">
+        </div>
+        <div class="thumb-list">
+          <div class="thumb-item active" data-src="https://images.unsplash.com/photo-1768726455388-40aaf49698d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600">
+            <img src="https://images.unsplash.com/photo-1768726455388-40aaf49698d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=140" alt="View 1">
+          </div>
+          <div class="thumb-item" data-src="https://images.unsplash.com/photo-1587754823609-6c7ead28a09f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600">
+            <img src="https://images.unsplash.com/photo-1587754823609-6c7ead28a09f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=140" alt="View 2">
+          </div>
+          <div class="thumb-item" data-src="https://images.unsplash.com/photo-1576596218485-5af9272c4a97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600">
+            <img src="https://images.unsplash.com/photo-1576596218485-5af9272c4a97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=140" alt="View 3">
+          </div>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <span class="product-category-badge">Storage</span>
+        <h1>Ceramic Spice Jar Collection</h1>
+
+        <div class="product-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-count">4.9 · 189 reviews</span>
+        </div>
+
+        <div class="price-block">
+          <span class="price-current">$55</span>
+          <span class="price-old">$78</span>
+          <span class="product-badge badge-sale" style="position:static;margin-left:8px">Sale</span>
+        </div>
+
+        <p class="product-desc">
+          A curated set of 12 hand-crafted ceramic spice jars with airtight bamboo lids and cork-seal technology that preserves aroma and potency far longer than plastic or glass containers. The matte glaze finish and uniform sizing create a beautiful, organized spice station that elevates any kitchen aesthetic. Each jar is dishwasher-safe (hand-wash bamboo lids) and food-safe certified. Includes adhesive chalkboard labels and a quality chalk pen for fully customizable labeling. Stack them, line them up, or mount them — these jars work every way.
+        </p>
+
+        <div class="qty-label">Quantity</div>
+        <div class="qty-selector">
+          <button class="qty-btn" id="qty-minus">−</button>
+          <input type="number" class="qty-input" id="qty-input" value="1" min="1">
+          <button class="qty-btn" id="qty-plus">+</button>
+        </div>
+
+        <div class="color-swatches">
+          <div class="swatches-label">Glaze Color</div>
+          <div class="swatch-list">
+            <div class="swatch active" style="background:#F8F4EF;border:3px solid #1C1110" title="Cream"></div>
+            <div class="swatch" style="background:#1C1110" title="Matte Black"></div>
+            <div class="swatch" style="background:#F4A261" title="Amber Spice"></div>
+          </div>
+        </div>
+
+        <div class="product-actions">
+          <button class="btn-red" id="detail-add-cart" data-product-id="P005">Add to Cart</button>
+          <button class="btn-outline" id="detail-buy-now" data-product-id="P005">Buy Now</button>
+        </div>
+
+        <div class="trust-badges">
+          <div class="trust-badge"><span class="icon">🚚</span> Free shipping $75+</div>
+          <div class="trust-badge"><span class="icon">↩</span> 30-day returns</div>
+          <div class="trust-badge"><span class="icon">🔒</span> Secure checkout</div>
+          <div class="trust-badge"><span class="icon">✓</span> In stock</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="product-tabs-section">
+  <div class="container">
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="description">Description</button>
+      <button class="tab-btn" data-tab="specs">Specifications</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-description">
+      <p>The CRUDE. Ceramic Spice Jar Collection transforms the most overlooked storage problem in the kitchen into a design statement. Most spice storage fails on two fronts: poor sealing ruins freshness, and mismatched containers create visual chaos. We solved both.</p>
+      <p>Each jar is formed from food-grade stoneware and sealed with a tight-fitting bamboo lid using a natural cork gasket that creates a near-airtight seal. This dramatically slows oxidation and moisture infiltration — the two biggest enemies of spice quality and flavor.</p>
+      <p>The collection includes 12 jars in two sizes: 8 standard jars (4 oz each) for everyday spices and 4 large jars (8 oz each) for bulk staples like salt, pepper, red pepper flakes, and cinnamon. All jars have the same diameter for clean visual alignment.</p>
+      <ul>
+        <li>12-jar set: 8 standard (4 oz) + 4 large (8 oz)</li>
+        <li>Airtight bamboo + cork-seal lids</li>
+        <li>Includes adhesive chalkboard labels and chalk pen</li>
+        <li>Uniform diameter for clean shelf alignment</li>
+        <li>Lead-free, food-safe ceramic glaze</li>
+        <li>Dishwasher-safe jars (hand-wash lids)</li>
+      </ul>
+    </div>
+
+    <div class="tab-panel" id="tab-specs">
+      <table class="specs-table">
+        <tr><td>SKU</td><td>CRD-P005</td></tr>
+        <tr><td>Pieces</td><td>12 jars + 12 bamboo lids + labels + pen</td></tr>
+        <tr><td>Jar Sizes</td><td>8× Standard 4 oz / 4× Large 8 oz</td></tr>
+        <tr><td>Diameter</td><td>2.5 inches (uniform across all jars)</td></tr>
+        <tr><td>Material (jar)</td><td>High-fire food-safe stoneware</td></tr>
+        <tr><td>Material (lid)</td><td>FSC bamboo with cork gasket seal</td></tr>
+        <tr><td>Glaze</td><td>Lead-free, cadmium-free, food-safe</td></tr>
+        <tr><td>Jar Dishwasher Safe</td><td>Yes</td></tr>
+        <tr><td>Lid Care</td><td>Hand wash only</td></tr>
+        <tr><td>Warranty</td><td>1 year against defects</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="related-section">
+  <div class="container">
+    <div class="section-header">
+      <div><div class="section-label">Also Love</div><h2 class="section-title">Related Products</h2></div>
+    </div>
+    <div class="related-grid">
+      <div class="product-card">
+        <div class="product-card-img">
+          <a href="product-mixingbowl.html"><img src="https://images.unsplash.com/photo-1762922425155-d03e6997e33e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600" alt="Mixing Bowls" loading="lazy"></a>
+          <span class="product-badge badge-new">New</span>
+        </div>
+        <div class="product-card-body">
+          <div class="product-category">Bowls</div>
+          <div class="product-name">Ceramic Mixing Bowl Set</div>
+          <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(143)</span></div>
+          <div class="product-price"><span class="price-current">$75</span></div>
+          <div class="product-card-actions">
+            <button class="btn-red" onclick="addToCart('P004')">Add to Cart</button>
+            <a href="product-mixingbowl.html" class="btn-outline">View</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">
+          <a href="product-cuttingboard.html"><img src="https://images.unsplash.com/photo-1549859454-6271f0764d7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600" alt="Cutting Board" loading="lazy"></a>
+          <span class="product-badge badge-sale">Sale</span>
+        </div>
+        <div class="product-card-body">
+          <div class="product-category">Boards</div>
+          <div class="product-name">Bamboo Cutting Board Set</div>
+          <div class="product-rating"><span class="stars">★★★★½</span><span class="rating-count">(224)</span></div>
+          <div class="product-price"><span class="price-current">$42</span><span class="price-old">$60</span></div>
+          <div class="product-card-actions">
+            <button class="btn-red" onclick="addToCart('P003')">Add to Cart</button>
+            <a href="product-cuttingboard.html" class="btn-outline">View</a>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">
+          <a href="product-knife.html"><img src="https://images.unsplash.com/photo-1638953479969-d89a536026ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600" alt="Knife Set" loading="lazy"></a>
+          <span class="product-badge badge-best">Best Seller</span>
+        </div>
+        <div class="product-card-body">
+          <div class="product-category">Knives</div>
+          <div class="product-name">Pro Chef's Knife Set</div>
+          <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(312)</span></div>
+          <div class="product-price"><span class="price-current">$89</span><span class="price-old">$129</span></div>
+          <div class="product-card-actions">
+            <button class="btn-red" onclick="addToCart('P001')">Add to Cart</button>
+            <a href="product-knife.html" class="btn-outline">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">CRUDE<span style="color:var(--red)">.</span></a>
+        <p>Premium kitchen tools for serious cooks. Cook bold. Live raw.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📸</a><a href="#" class="social-btn">🎵</a>
+          <a href="#" class="social-btn">📌</a><a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul>
+        <li><a href="products.html">All Products</a></li>
+        <li><a href="product-knife.html">Knives</a></li>
+        <li><a href="product-skillet.html">Cookware</a></li>
+        <li><a href="product-cuttingboard.html">Boards</a></li>
+        <li><a href="product-mixingbowl.html">Bowls</a></li>
+        <li><a href="product-spicejars.html">Storage</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Company</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CRUDE. All rights reserved. | <a href="mailto:hello@crude.site">hello@crude.site</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner">
+  <p>We use cookies. See our <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn-red" id="cookie-accept">Accept</button>
+    <button class="btn-outline" id="cookie-decline">Decline</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

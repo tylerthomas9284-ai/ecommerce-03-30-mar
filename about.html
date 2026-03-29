@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — CRUDE.</title>
+  <meta name="description" content="The story behind CRUDE. — premium kitchen tools built for serious cooks. Cook Bold. Live Raw.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">CRUDE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-btn">🛒<span class="cart-count">0</span></a>
+      <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="menu-close">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="products.html" onclick="toggleMenu()">Shop</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="cart.html" onclick="toggleMenu()">Cart</a>
+</div>
+
+<!-- ── ABOUT HERO ──────────────────────────────────────── -->
+<section class="about-hero">
+  <div class="about-hero-left">
+    <div class="container">
+      <span class="hero-eyebrow">Our Story</span>
+      <h1>We Are<br><span style="color:var(--red)">CRUDE.</span></h1>
+      <p style="font-size:1.1rem;max-width:480px;color:#444;margin-top:1.2rem;line-height:1.8">
+        Born in an Austin test kitchen. Built by cooks who got tired of gear that looked good on camera but failed at the cutting board. We make tools that work as hard as you do — no excuses, no shortcuts.
+      </p>
+      <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="products.html" class="btn-red">Shop Now</a>
+        <a href="contact.html" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </div>
+  <div class="about-hero-right">
+    <img
+      src="https://images.unsplash.com/photo-1604543448342-6a500ad7b5c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=700"
+      alt="CRUDE. Kitchen Story"
+    >
+  </div>
+</section>
+
+<!-- ── STATS ROW ───────────────────────────────────────── -->
+<div class="stats-row">
+  <div class="stat-box">
+    <strong>30K+</strong>
+    <span>Happy Customers</span>
+  </div>
+  <div class="stat-box">
+    <strong>4.9★</strong>
+    <span>Average Rating</span>
+  </div>
+  <div class="stat-box">
+    <strong>100%</strong>
+    <span>Premium Materials</span>
+  </div>
+  <div class="stat-box">
+    <strong>5+</strong>
+    <span>Years In Business</span>
+  </div>
+</div>
+
+<!-- ── BRAND STORY ─────────────────────────────────────── -->
+<section style="padding: 80px 0; border-bottom: var(--border)">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center">
+      <div>
+        <div class="section-label">Our Origin</div>
+        <h2 style="margin-top:0.5rem;margin-bottom:1.5rem">The Kitchen Doesn't Lie</h2>
+        <p style="color:#444;margin-bottom:1.2rem;line-height:1.8">CRUDE. started with a single frustration: premium-priced kitchen tools that felt cheap in the hand and quit after a year. Our founder, a former line cook turned product obsessive, spent three years sourcing, testing, and rejecting hundreds of manufacturers before finding partners who matched our standards.</p>
+        <p style="color:#444;margin-bottom:1.2rem;line-height:1.8">We launched in 2021 with five products. That number hasn't changed. Not because we can't expand — but because we believe in mastering the essentials. Every product in the CRUDE. lineup has been used in real kitchens by real cooks who push gear to its limit.</p>
+        <p style="color:#444;line-height:1.8">We are based in Austin, Texas. We test everything in house. We stand behind everything we sell with our lifetime guarantee on knives and a 30-day no-questions return policy across the board.</p>
+      </div>
+      <div style="border:var(--border);box-shadow:var(--shadow-lg);overflow:hidden">
+        <img
+          src="https://images.unsplash.com/photo-1638953479969-d89a536026ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600"
+          alt="CRUDE. Knives"
+          style="width:100%;display:block"
+        >
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MISSION ─────────────────────────────────────────── -->
+<section class="mission-section">
+  <div class="container">
+    <h2>Our Mission</h2>
+    <p class="big-quote">"Make the best tools accessible to every cook who gives a damn."</p>
+    <p>We believe great cooking starts with great gear — and great gear shouldn't require a celebrity chef budget. CRUDE. exists at the intersection of professional-grade performance and real-world pricing. No lifestyle tax. No logo premium. Just honest, hard-working kitchen tools that respect your craft and your wallet.</p>
+  </div>
+</section>
+
+<!-- ── VALUES GRID ─────────────────────────────────────── -->
+<section class="values-section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">What We Stand For</div>
+        <h2 class="section-title">Our Values</h2>
+      </div>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="icon">⚒</div>
+        <h3>Quality Obsessed</h3>
+        <p>We reject anything that doesn't pass our six-month real-kitchen testing protocol. If it fails in testing, it never ships. Period.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🌿</div>
+        <h3>Sustainably Made</h3>
+        <p>FSC-certified bamboo, natural seasoning oils, minimal plastic packaging. We take our environmental footprint seriously at every step.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🔪</div>
+        <h3>Chef Approved</h3>
+        <p>Every product is tested by working chefs and home cooks before launch. Real kitchens. Real meals. Real feedback. No exceptions.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🙋</div>
+        <h3>Women-Led</h3>
+        <p>CRUDE. is founded and led by women. We believe diverse leadership builds better products, a better culture, and a better brand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ─────────────────────────────────────────────── -->
+<section style="padding:80px 0;background:var(--black);border-top:var(--border);border-bottom:var(--border);text-align:center">
+  <div class="container">
+    <h2 style="color:var(--cream);margin-bottom:1rem">Ready to Cook Bold?</h2>
+    <p style="color:#aaa;max-width:500px;margin:0 auto 2rem">Explore the full CRUDE. collection and build a kitchen that's as serious as your cooking.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+      <a href="products.html" class="btn-amber">Shop All Products</a>
+      <a href="contact.html" class="btn-outline" style="color:var(--cream)">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">CRUDE<span style="color:var(--red)">.</span></a>
+        <p>Premium kitchen tools for serious cooks. Cook bold. Live raw.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📸</a><a href="#" class="social-btn">🎵</a>
+          <a href="#" class="social-btn">📌</a><a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul>
+        <li><a href="products.html">All Products</a></li>
+        <li><a href="product-knife.html">Knives</a></li>
+        <li><a href="product-skillet.html">Cookware</a></li>
+        <li><a href="product-cuttingboard.html">Boards</a></li>
+        <li><a href="product-mixingbowl.html">Bowls</a></li>
+        <li><a href="product-spicejars.html">Storage</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Company</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">FAQ</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CRUDE. All rights reserved. | <a href="mailto:hello@crude.site">hello@crude.site</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner">
+  <p>We use cookies. See our <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn-red" id="cookie-accept">Accept</button>
+    <button class="btn-outline" id="cookie-decline">Decline</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

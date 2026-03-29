@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — CRUDE.</title>
+  <meta name="description" content="Review your CRUDE. kitchen tools cart and proceed to checkout.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">CRUDE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-btn">🛒<span class="cart-count">0</span></a>
+      <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="menu-close">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="products.html" onclick="toggleMenu()">Shop</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="cart.html" onclick="toggleMenu()">Cart</a>
+</div>
+
+<!-- ── PAGE HERO ──────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container">
+    <h1>Your Cart</h1>
+    <p>Review your items before checkout. Free shipping on orders over $75.</p>
+  </div>
+</div>
+
+<!-- ── CART CONTENT ───────────────────────────────────── -->
+<section class="cart-section">
+  <div class="container">
+    <div id="cart-container">
+      <!-- Rendered by renderCartPage() in script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ── PROMO BANNER ─────────────────────────────────────── -->
+<div class="promo-banner">
+  <p>USE CODE <strong>CRUDE10</strong> FOR 10% OFF — USE CODE <strong>KITCHEN</strong> FOR FREE SHIPPING</p>
+</div>
+
+<!-- ── FEATURES STRIP ───────────────────────────────────── -->
+<div class="features-strip">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">🚚</div>
+        <div class="feature-title">Free Shipping</div>
+        <div class="feature-desc">On orders over $75</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔪</div>
+        <div class="feature-title">Premium Quality</div>
+        <div class="feature-desc">Chef-tested gear</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">↩</div>
+        <div class="feature-title">30-Day Returns</div>
+        <div class="feature-desc">No questions asked</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">Secure Checkout</div>
+        <div class="feature-desc">SSL encrypted</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">CRUDE<span style="color:var(--red)">.</span></a>
+        <p>Premium kitchen tools for serious cooks. Cook bold. Live raw.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📸</a><a href="#" class="social-btn">🎵</a>
+          <a href="#" class="social-btn">📌</a><a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul>
+        <li><a href="products.html">All Products</a></li>
+        <li><a href="product-knife.html">Knives</a></li>
+        <li><a href="product-skillet.html">Cookware</a></li>
+        <li><a href="product-cuttingboard.html">Boards</a></li>
+        <li><a href="product-mixingbowl.html">Bowls</a></li>
+        <li><a href="product-spicejars.html">Storage</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Company</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CRUDE. All rights reserved. | <a href="mailto:hello@crude.site">hello@crude.site</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner">
+  <p>We use cookies. See our <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn-red" id="cookie-accept">Accept</button>
+    <button class="btn-outline" id="cookie-decline">Decline</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

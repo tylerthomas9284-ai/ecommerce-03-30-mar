@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — CRUDE.</title>
+  <meta name="description" content="Get in touch with the CRUDE. team. Questions about orders, products, or wholesale — we're here.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">CRUDE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-btn">🛒<span class="cart-count">0</span></a>
+      <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="menu-close">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="products.html" onclick="toggleMenu()">Shop</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="cart.html" onclick="toggleMenu()">Cart</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We're a small team and we actually read every message. Expect a reply within 24 hours on business days.</p>
+  </div>
+</div>
+
+<section class="contact-section">
+  <div class="container">
+
+    <!-- ── CONTACT CARDS ───────────────────────────────── -->
+    <div class="contact-cards-grid">
+      <div class="contact-card">
+        <div class="icon">✉</div>
+        <h4>Email Us</h4>
+        <p><a href="mailto:hello@crude.site">hello@crude.site</a></p>
+        <p style="font-size:0.72rem;color:#aaa;margin-top:4px">Response within 24 hours</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">📞</div>
+        <h4>Call Us</h4>
+        <p><a href="tel:+18005550182">+1 (800) 555-0182</a></p>
+        <p style="font-size:0.72rem;color:#aaa;margin-top:4px">Mon–Fri, 9am–6pm CT</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">📍</div>
+        <h4>Visit Us</h4>
+        <p>42 Iron Forge Blvd</p>
+        <p>Austin, TX 78701</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">🕐</div>
+        <h4>Business Hours</h4>
+        <p>Mon–Fri: 9am–6pm CT</p>
+        <p>Sat–Sun: Closed</p>
+      </div>
+    </div>
+
+    <!-- ── CONTACT FORM + FAQ ─────────────────────────── -->
+    <div class="contact-layout">
+
+      <!-- Form -->
+      <div class="contact-form">
+        <h2>Send A Message</h2>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Your Name *</label>
+              <input type="text" class="form-input" id="contact-name" placeholder="Jane Smith" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email Address *</label>
+              <input type="email" class="form-input" id="contact-email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-subject">Subject *</label>
+            <select class="form-input" id="contact-subject" required>
+              <option value="">Select a subject</option>
+              <option>Order Status / Tracking</option>
+              <option>Returns &amp; Exchanges</option>
+              <option>Product Questions</option>
+              <option>Care &amp; Maintenance</option>
+              <option>Wholesale Inquiry</option>
+              <option>Press / Media</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contact-message">Your Message *</label>
+            <textarea class="form-input" id="contact-message" rows="6" placeholder="Tell us how we can help..." required style="resize:vertical"></textarea>
+          </div>
+
+          <button type="submit" class="btn-red" style="width:100%">Send Message →</button>
+        </form>
+      </div>
+
+      <!-- FAQ -->
+      <div class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What is your return policy?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            We offer a 30-day no-questions-asked return policy on all products. Items must be unused and in original packaging for a full refund. If you received a defective or damaged item, we'll cover the return shipping. To initiate a return, email us at hello@crude.site with your order number.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does shipping take?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Standard shipping (3–5 business days) is free on orders over $75. Orders under $75 ship for $8.99. We also offer expedited 2-day shipping for $14.99 and overnight shipping for $24.99. Orders placed before 2pm CT Monday–Friday are dispatched the same day. You'll receive a tracking number by email as soon as your order ships.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What materials do you use?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            We use only food-grade, premium materials across our entire range. Our knives are forged from X50CrMoV15 German high-carbon stainless steel. Cast iron is virgin-poured and pre-seasoned with 100% flaxseed oil. Cutting boards use FSC-certified Moso bamboo. All ceramic pieces feature lead-free, cadmium-free food-safe glazes. We never use plastic in any cooking-contact surface.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How do I care for my CRUDE. products?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Knife care: hand wash, dry immediately, store in the block. Never dishwasher. Sharpen regularly using the included honing rod. Cast iron: hand wash with hot water and a stiff brush, dry thoroughly on the stovetop over low heat, and apply a thin coat of food-safe oil before storing. Bamboo boards: hand wash only, oil monthly with mineral oil. Ceramic bowls and spice jars: dishwasher safe (hand wash bamboo lids).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you offer wholesale or bulk pricing?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Yes, we work with select retailers, restaurants, and culinary schools. Wholesale orders typically require a minimum purchase of $500. For wholesale inquiries, please email hello@crude.site with "Wholesale Inquiry" in the subject line, your business name, and estimated monthly volume. Our team will respond within 2–3 business days with pricing and terms.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">CRUDE<span style="color:var(--red)">.</span></a>
+        <p>Premium kitchen tools for serious cooks. Cook bold. Live raw.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📸</a><a href="#" class="social-btn">🎵</a>
+          <a href="#" class="social-btn">📌</a><a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul>
+        <li><a href="products.html">All Products</a></li>
+        <li><a href="product-knife.html">Knives</a></li>
+        <li><a href="product-skillet.html">Cookware</a></li>
+        <li><a href="product-cuttingboard.html">Boards</a></li>
+        <li><a href="product-mixingbowl.html">Bowls</a></li>
+        <li><a href="product-spicejars.html">Storage</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Company</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">FAQ</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CRUDE. All rights reserved. | <a href="mailto:hello@crude.site">hello@crude.site</a></p>
+      <p>42 Iron Forge Blvd, Austin TX 78701</p>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner">
+  <p>We use cookies. See our <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn-red" id="cookie-accept">Accept</button>
+    <button class="btn-outline" id="cookie-decline">Decline</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

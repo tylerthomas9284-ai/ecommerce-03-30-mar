@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — CRUDE.</title>
+  <meta name="description" content="Complete your CRUDE. kitchen tools order. Secure checkout with multiple payment options.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">CRUDE<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-btn">🛒<span class="cart-count">0</span></a>
+      <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-menu-close" id="menu-close">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="products.html" onclick="toggleMenu()">Shop</a>
+  <a href="about.html" onclick="toggleMenu()">About</a>
+  <a href="contact.html" onclick="toggleMenu()">Contact</a>
+  <a href="cart.html" onclick="toggleMenu()">Cart</a>
+</div>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Checkout</h1>
+    <p>You're one step away from cooking bold. Complete your order below.</p>
+  </div>
+</div>
+
+<!-- ── CHECKOUT CONTENT ───────────────────────────────── -->
+<section class="checkout-section">
+  <div class="container">
+    <div class="checkout-layout">
+
+      <!-- ── LEFT: FORM ─────────────────────────────── -->
+      <div class="checkout-form-area">
+        <form id="checkout-form">
+
+          <!-- Shipping Info -->
+          <h2>Shipping Information</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="first-name">First Name *</label>
+              <input type="text" class="form-input" id="first-name" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="last-name">Last Name *</label>
+              <input type="text" class="form-input" id="last-name" placeholder="Smith" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address *</label>
+              <input type="email" class="form-input" id="email" placeholder="jane@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number *</label>
+              <input type="tel" class="form-input" id="phone" placeholder="+1 (555) 000-0000" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="address">Street Address *</label>
+            <input type="text" class="form-input" id="address" placeholder="123 Ironclad Ave" required>
+          </div>
+
+          <div class="form-row-3">
+            <div class="form-group">
+              <label class="form-label" for="city">City *</label>
+              <input type="text" class="form-input" id="city" placeholder="Austin" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="state">State *</label>
+              <select class="form-input" id="state" required>
+                <option value="">Select State</option>
+                <option>AL</option><option>AK</option><option>AZ</option><option>AR</option>
+                <option>CA</option><option>CO</option><option>CT</option><option>DE</option>
+                <option>FL</option><option>GA</option><option>HI</option><option>ID</option>
+                <option>IL</option><option>IN</option><option>IA</option><option>KS</option>
+                <option>KY</option><option>LA</option><option>ME</option><option>MD</option>
+                <option>MA</option><option>MI</option><option>MN</option><option>MS</option>
+                <option>MO</option><option>MT</option><option>NE</option><option>NV</option>
+                <option>NH</option><option>NJ</option><option>NM</option><option>NY</option>
+                <option>NC</option><option>ND</option><option>OH</option><option>OK</option>
+                <option>OR</option><option>PA</option><option>RI</option><option>SC</option>
+                <option>SD</option><option selected>TX</option><option>UT</option>
+                <option>VT</option><option>VA</option><option>WA</option><option>WV</option>
+                <option>WI</option><option>WY</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="zip">ZIP Code *</label>
+              <input type="text" class="form-input" id="zip" placeholder="78701" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="country">Country *</label>
+            <select class="form-input" id="country" required>
+              <option selected>United States</option>
+              <option>Canada</option>
+              <option>United Kingdom</option>
+              <option>Australia</option>
+              <option>Germany</option>
+              <option>France</option>
+            </select>
+          </div>
+
+          <hr class="section-divider">
+
+          <!-- Payment -->
+          <div class="payment-tabs">
+            <h3>Payment Method</h3>
+            <div class="payment-tab-buttons">
+              <button type="button" class="payment-tab-btn active" data-tab="card">💳 Credit Card</button>
+              <button type="button" class="payment-tab-btn" data-tab="paypal">🅿 PayPal</button>
+              <button type="button" class="payment-tab-btn" data-tab="cod">💵 Cash on Delivery</button>
+            </div>
+
+            <!-- Credit Card Panel -->
+            <div class="payment-panel active" id="payment-card">
+              <div class="form-group">
+                <label class="form-label" for="card-number">Card Number</label>
+                <input type="text" class="form-input" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="card-expiry">Expiry Date</label>
+                  <input type="text" class="form-input" id="card-expiry" placeholder="MM / YY" maxlength="7">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="card-cvv">CVV</label>
+                  <input type="text" class="form-input" id="card-cvv" placeholder="123" maxlength="4">
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="card-name">Name on Card</label>
+                <input type="text" class="form-input" id="card-name" placeholder="Jane Smith">
+              </div>
+              <div class="payment-note">
+                <span class="icon">🔒</span>
+                Your card information is encrypted and never stored on our servers. Transactions are processed through our PCI-compliant payment partner.
+              </div>
+            </div>
+
+            <!-- PayPal Panel -->
+            <div class="payment-panel" id="payment-paypal">
+              <div class="payment-note" style="text-align:center;padding:32px">
+                <div style="font-size:3rem;margin-bottom:1rem;">🅿</div>
+                <p style="font-size:1rem;font-weight:700;text-transform:uppercase;margin-bottom:0.5rem;">Pay with PayPal</p>
+                <p>After placing your order, you will be redirected to PayPal to complete your payment securely. You can pay with your PayPal balance, bank account, or any card linked to your PayPal account.</p>
+              </div>
+            </div>
+
+            <!-- COD Panel -->
+            <div class="payment-panel" id="payment-cod">
+              <div class="payment-note" style="text-align:center;padding:32px">
+                <div style="font-size:3rem;margin-bottom:1rem;">💵</div>
+                <p style="font-size:1rem;font-weight:700;text-transform:uppercase;margin-bottom:0.5rem;">Cash on Delivery</p>
+                <p>Pay in cash when your order arrives. Please have the exact amount ready at the time of delivery. A $2.50 COD processing fee applies. Available for orders under $200 within the contiguous US.</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-red" style="width:100%;font-size:1rem;padding:18px">
+            Place Order →
+          </button>
+
+          <!-- Buyer Protection -->
+          <div class="buyer-protection">
+            <div class="protect-item"><span class="icon">✓</span> 256-Bit SSL</div>
+            <div class="protect-item"><span class="icon">✓</span> PCI Compliant</div>
+            <div class="protect-item"><span class="icon">✓</span> 30-Day Returns</div>
+            <div class="protect-item"><span class="icon">✓</span> Buyer Protection</div>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- ── RIGHT: ORDER SUMMARY ───────────────────── -->
+      <div class="checkout-summary" id="checkout-summary">
+        <!-- Rendered by renderCheckoutSummary() -->
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">CRUDE<span style="color:var(--red)">.</span></a>
+        <p>Premium kitchen tools for serious cooks. Cook bold. Live raw.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">📸</a><a href="#" class="social-btn">🎵</a>
+          <a href="#" class="social-btn">📌</a><a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul>
+        <li><a href="products.html">All Products</a></li>
+        <li><a href="product-knife.html">Knives</a></li>
+        <li><a href="product-skillet.html">Cookware</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Company</h4><ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Legal</h4><ul>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="terms-conditions.html">Terms &amp; Conditions</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
+        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CRUDE. All rights reserved. | <a href="mailto:hello@crude.site">hello@crude.site</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="cookie-banner" class="cookie-banner">
+  <p>We use cookies. See our <a href="cookie-policy.html">Cookie Policy</a>.</p>
+  <div class="cookie-actions">
+    <button class="btn-red" id="cookie-accept">Accept</button>
+    <button class="btn-outline" id="cookie-decline">Decline</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
